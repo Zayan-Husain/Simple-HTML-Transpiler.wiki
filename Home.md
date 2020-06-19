@@ -8,5 +8,15 @@ Here is how to create a:
 To create an image, you write the url in double quotes ("") and then write the word `IMG`.
 
 An example is:
-`" https://your_website.com/your_image.png" IMG`
-If you want a placeholder image, just put: `IMG` and you will get a placeholder.
+`" https://your_website.com/your_image.png" IMG PRINTHTML`
+If you want a placeholder image, just put: `IMG PRINTHTML` and you will get a placeholder.
+
+## Hello, World
+To create a basic page example (to write "Hello, World" on a page), you just need to write this:
+`" Hello, World" title1 PRINTHTML` and you have a big title of "Hello, World!".
+
+## 3 Column layout
+To create a 3 column layout you only need to write: 
+`ROW 12 4 COL " column 1" p
+12 4 COL " column 2" p
+12 4 COL " column 3" p PRINTHTML`
