@@ -17,6 +17,7 @@ To create a basic page example (to write "Hello, World" on a page), you just nee
 
 ## 3 Column layout
 To create a 3 column layout you only need to write: 
+
 `ROW 12 4 COL " column 1" p
 12 4 COL " column 2" p
 12 4 COL " column 3" p PRINTHTML`
