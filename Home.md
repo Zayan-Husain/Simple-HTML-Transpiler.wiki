@@ -11,7 +11,7 @@ An example is:
 
 `" https://your_website.com/your_image.png" IMG PRINTHTML`
 
-If you want a placeholder image, just put: `IMG PRINTHTML` and you will get a placeholder.
+If you want a placeholder image, just put: `IMG PRINTHTML` and you will get a kitten placeholder.
 
 ## Hello, World
 To create a basic page example (to write "Hello, World" on a page), you just need to write this:
