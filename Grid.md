@@ -15,3 +15,23 @@ To create a 4 column layout, you do:
 12 3 COL " column 2" p
 12 3 COL " column 3" p
 12 3 COL " column 4" p PRINTHTML`
+
+To create uneven columns, it's basically the same thing.
+
+`ROW 12 6 COL " column 1" p
+12 2 COL " column 2"
+12 4 COL " column 3"`
+
+If the sum of all column sizes is more than 12, the last column(s) would go to the next line.
+
+`ROW 12 9 COL " column 1" p
+12 6 COL " column 2 (on the next line)" p`
+
+6 + 9 > 12, so the last column goes to the next line.
+
+In the next example, there will be 3 lines that go to the next line.
+
+`ROW 12 10 COL " column 1" p
+12 10 COL " column 2 (on the next line)" p
+12 10 COL " column 3 (on the next NEXT line)" p
+12 6 COL " column 4"`
