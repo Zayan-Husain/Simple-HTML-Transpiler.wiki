@@ -29,9 +29,9 @@ If the sum of all column sizes is more than 12, the last column(s) would go to t
 
 6 + 9 > 12, so the last column goes to the next line.
 
-In the next example, there will be 3 lines that go to the next line.
+In the next example, there will be 3 columns that go to the next line.
 
 `ROW 12 10 COL " column 1" p
 12 10 COL " column 2 (on the next line)" p
 12 10 COL " column 3 (on the next NEXT line)" p
-12 6 COL " column 4"`
+12 6 COL " column 4 (on the last line, finishes last line)" p PRINTHTML`
