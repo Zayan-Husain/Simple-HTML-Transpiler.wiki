@@ -1,6 +1,7 @@
 # Cheatsheet
 
 /* This is a comment. It gets skipped when you run the code. */
+
 /* These are all html commands in our language, except for the rows and columns (see layout tutorial). */
 
 " {custom class}" " https://www.google.com" " {link text}" LINK
