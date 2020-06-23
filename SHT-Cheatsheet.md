@@ -4,6 +4,18 @@
 
 /* These are all html commands in our language, except for the rows and columns (see layout tutorial). */
 
+/* top menu */ 
+
+ROW 
+
+[ " link text 1" " link text 2" " link text 3" ] 
+
+[ " https://www.url_for_link_text_1.com" " https://www.url_for_link_text_2.com" " https://www.url_for_link_text_3.com" ] 
+
+" https://www.image_address(optional).com" 
+
+MENU
+
 " {custom class}" " https://www.google.com" " {link text}" LINK
 
 LOREM p
@@ -12,31 +24,29 @@ LOREM p
 
 " {URL (optional) }" IMG
 
-/* placeholder image */
-IMG
+/* placeholder image */ IMG
 
-/* big title */
-" I'm a big title" title1
+/* big title */ " I'm a big title" title1
 
-/* subtitle */
-" Subtitle" title2
+/* subtitle */ " Subtitle" title2
 
-/* arrays */
-[ " item 1" " item 2" " item 3" ]
+/* footer */ 
+ROW 
 
-/* top menu */
-[ " link text 1" " link text 2" " link text 3" ] [ " https://www.url_for_link_text_1.com" " https://www.url_for_link_text_2.com" 
-" https://www.url_for_link_text_3.com" ] " https://www.image_address(optional).com" MENU
+footerstart 
 
-/* footer */
-footerstart
-[ " link 1" " second link" " third link" " last link" ] [ " https://www.url_for_link_1.com" " https://www.url_for_link_2.com" 
-" https://www.url_for_link_3.com" ] footeritem
-footeritem
-footerend
+[ " https://www.url_for_link_1.com" " https://www.url_for_link_2.com" " https://www.url_for_link_3.com" " https://www.url_for_link_4.com" ]
+
+ [ " link 1" " second link" " third link" " last link" ] 
+
+footeritem 
+
+footeritem 
+
+" {Company Name}" " 2020" footerend
 
 /* If you have written html before, you can use this: */
 
-`" <input type='text'> <b class='red-text'>WARNING: blah blah</b> <noscript>install javascript</noscript>" HTML`
+" <input type='text'> <b class='red-text'>WARNING: blah blah</b> <noscript>install javascript</noscript>" HTML
 
 PRINTHTML
