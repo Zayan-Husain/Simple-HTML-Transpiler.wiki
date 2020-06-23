@@ -26,3 +26,6 @@ To create a 3 column layout you only need to write:
 `ROW 12 4 COL " column 1" p
 12 4 COL " column 2" p
 12 4 COL " column 3" p PRINTHTML`
+
+## Samples
+In the github page (https://github.com/Zayan-Husain/Scripting-Language), In the "code" directory, you will see a folder called "samples". Click that and you will see multiple ".txt" files. Their names are self-explanatory.
