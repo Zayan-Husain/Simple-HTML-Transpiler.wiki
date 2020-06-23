@@ -47,6 +47,6 @@ footeritem
 
 /* If you have written html before, you can use this: */
 
-" <input type='text'> <b class='red-text'>WARNING: blah blah</b> <noscript>install javascript</noscript>" HTML
+`" <input type='text'> <b class='red-text'>WARNING: blah blah</b> <noscript>install javascript</noscript>" HTML`
 
 PRINTHTML
