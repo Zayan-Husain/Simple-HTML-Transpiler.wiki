@@ -18,6 +18,9 @@ MENU
 
 " {custom class}" " https://www.google.com" " {link text}" LINK
 
+/* MENU2 is a menu without an image. */
+/* You can also just write menu2, and it becomes "link 1, link 2, link 3". */
+
 LOREM p
 
 " paragraph without lorem ipsum" p
