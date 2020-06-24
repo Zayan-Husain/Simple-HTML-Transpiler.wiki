@@ -3,7 +3,7 @@
 To write code, you can go to your favorite text editor (or just Notepad) and write code there.
 Then, you can go to 
 
-(link)
+https://zayan-husain.github.io/Scripting-Language/
 
 and paste the code in the text box.
 Then, you click the button "Submit" and see results at the bottom.
