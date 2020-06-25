@@ -36,4 +36,4 @@ It would look like this.
 
 12 means that the column would be the size of 12 columns on **small** screens. 6 means the column would be the size of 6 columns (half a row) on **large** screens.
 6 would be the first argument, and 12 would be the second argument (from the right).
-Sometimes words have a third optional argument for **classes** (see )
+Sometimes words have a third optional argument for **classes** (see https://github.com/Zayan-Husain/Simple-HTML-Transpiler/wiki/Classes).
