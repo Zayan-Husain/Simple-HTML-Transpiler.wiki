@@ -1,5 +1,5 @@
 # Cheatsheet
-
+`
 /* This is a comment. It gets skipped when you run the code. */
 
 /* These are all html commands in our language, except for the rows and columns (see layout tutorial). */
@@ -53,3 +53,4 @@ footeritem
 `" <input type='text'> <b class='red-text'>WARNING: blah blah</b> <noscript>install javascript</noscript>" HTML`
 
 PRINTHTML
+`
