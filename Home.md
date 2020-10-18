@@ -1,7 +1,5 @@
 # Simple HTML Transpiler Documentation
 Create a website without knowing HTML and CSS.
-_Easier than the English Language._
-
 Here is how to create a:
 
 ## Image
